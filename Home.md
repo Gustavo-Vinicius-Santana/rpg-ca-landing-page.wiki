@@ -8,8 +8,8 @@ Use os links abaixo para acessar as seções principais do projeto:
 
 ## 📜 Sumário
 
-- [Padrões de branch](#)
-- [Padrões de Commit](#)
-- [Padrões de pull request](#)
+- [Padrões de branch](https://github.com/Gustavo-Vinicius-Santana/rpg-ca-landing-page/wiki/padr%C3%B5es-de-nome-de-branch)
+- [Padrões de Commit](https://github.com/Gustavo-Vinicius-Santana/rpg-ca-landing-page/wiki/Padr%C3%B5es-de-commit)
+- [Padrões de pull request](https://github.com/Gustavo-Vinicius-Santana/rpg-ca-landing-page/wiki/padr%C3%B5es-de-pull-request)
 
 ---
